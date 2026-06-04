@@ -36,6 +36,10 @@ html {
     font-size: 16px;
 }
 
+section {
+    scroll-margin-top: 90px;
+}
+
 body {
     background-color: var(--bg-dark);
     color: var(--text-primary);
@@ -1709,6 +1713,29 @@ a {
 }
 
 @media (max-width: 768px) {
+    /* Base Container & Card Adjustments to prevent cramped text */
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    .glass-card {
+        padding: 1.5rem;
+    }
+
+    section {
+        padding: 4rem 0;
+        scroll-margin-top: 80px; /* slightly smaller offset for mobile */
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .section-header {
+        margin-bottom: 2.5rem;
+    }
+
     /* Navigation Menu */
     .mobile-nav-toggle {
         display: flex;
@@ -1761,11 +1788,24 @@ a {
 
     .hero-actions {
         justify-content: center;
+        width: 100%;
+        flex-direction: column;
+        gap: 1rem;
     }
 
+    .hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-social-proof {
+        justify-content: center;
+    }
+
+    /* Avatar Card Sizing to fit mobile screens perfectly without badge spillover */
     .avatar-card {
-        width: 320px;
-        height: 380px;
+        width: 290px;
+        height: 340px;
         border-radius: 28px;
     }
 
@@ -1781,23 +1821,80 @@ a {
         border-radius: 25px;
     }
 
+    /* Position badges closer on mobile and make them more compact */
+    .avatar-badge {
+        font-size: 0.75rem;
+        padding: 0.5rem 0.8rem;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
     .avatar-badge-1 {
-        left: -8%;
+        left: -5%;
         top: 12%;
     }
     .avatar-badge-2 {
-        right: -8%;
+        right: -5%;
         bottom: 12%;
     }
     .avatar-badge-3 {
         top: -8%;
-        right: 0%;
+        right: 2%;
     }
 
     .about-grid {
         grid-template-columns: 1fr;
+        gap: 2rem;
     }
 
+    .about-info-card {
+        padding: 1.5rem;
+    }
+
+    .detail-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        padding-bottom: 0.8rem;
+    }
+
+    .detail-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .detail-val {
+        text-align: left;
+    }
+
+    .about-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .stat-card {
+        padding: 1rem 0.5rem;
+        gap: 0.4rem;
+    }
+
+    .stat-icon {
+        font-size: 1.5rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .stat-num {
+        font-size: 1.4rem;
+        margin-bottom: 0.2rem;
+    }
+
+    .stat-desc {
+        font-size: 0.7rem;
+        line-height: 1.35;
+        color: var(--text-secondary);
+    }
+
+    /* Timeline adjustments */
     .timeline::after {
         left: 31px;
     }
@@ -1820,8 +1917,27 @@ a {
         grid-template-columns: 1fr;
     }
 
+    .portfolio-img-wrapper {
+        height: 280px;
+    }
+
+    .interactive-calendar-wrapper, .interactive-inbox-wrapper {
+        width: 95%;
+        height: 95%;
+        padding: 0.8rem;
+    }
+
     .contact-grid {
         grid-template-columns: 1fr;
+    }
+
+    .contact-grid-centered {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .contact-card {
+        padding: 1.25rem;
     }
 
     .footer-container {
@@ -1829,11 +1945,72 @@ a {
         gap: 1rem;
         text-align: center;
     }
+
+    /* Day in the life mobile overrides */
+    .day-in-life {
+        padding: 1.25rem;
+        margin-top: 2.5rem;
+    }
+
+    .day-in-life-title {
+        font-size: 1.3rem;
+    }
+
+    .day-in-life-intro {
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+    }
+
+    .day-slider-container {
+        gap: 1rem;
+    }
+
+    .day-time-tabs {
+        gap: 0.5rem;
+        padding-bottom: 0.8rem;
+    }
+
+    .day-tab {
+        padding: 0.5rem 0.8rem;
+    }
+
+    .tab-hour {
+        font-size: 0.95rem;
+    }
+
+    .tab-label {
+        font-size: 0.75rem;
+    }
+
+    .day-content-display {
+        padding: 1.25rem 1rem;
+        min-height: auto;
+    }
+
+    .day-details-header {
+        margin-bottom: 1rem;
+    }
+
+    .day-details-header h4 {
+        font-size: 1.15rem;
+        line-height: 1.4;
+    }
+
+    .day-details-text {
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+        line-height: 1.5;
+    }
+
+    .day-stat-chip {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.75rem;
+    }
 }
 
 @media (max-width: 480px) {
     .hero-title {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
     .skills-grid {
         grid-template-columns: 1fr;
@@ -1842,10 +2019,24 @@ a {
         grid-template-columns: repeat(2, 1fr);
     }
     .contact-form-wrapper {
-        padding: 1.5rem;
+        padding: 1.25rem;
     }
     .section-title {
-        font-size: 2.2rem;
+        font-size: 1.8rem;
+    }
+    .avatar-card {
+        width: 260px;
+        height: 310px;
+    }
+    .avatar-badge-1 {
+        left: -3%;
+    }
+    .avatar-badge-2 {
+        right: -3%;
+    }
+    .avatar-badge-3 {
+        right: 0%;
+        top: -10%;
     }
 }
 
