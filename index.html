@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessing Chidera | Social Media Virtual Assistant</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Portfolio of Okechukwu Blessing Chidera, a Certified Social Media Virtual Assistant. Combining Sociology & Anthropology with digital strategy to grow online communities, manage operations, and elevate brands.">
+    <meta name="keywords"
+        content="Virtual Assistant, Social Media Manager, Content Creator, Content Editor, Awka, Anambra, Nigeria, ALX Virtual Assistant, Sociology, Digital Strategy">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="preloader-active">
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <h1 class="preloader-logo">
+                <span class="preloader-accent">
+                    <span class="char" style="--i:1">C</span>
+                    <span class="char" style="--i:2">h</span>
+                    <span class="char" style="--i:3">i</span>
+                    <span class="char" style="--i:4">d</span>
+                    <span class="char" style="--i:5">e</span>
+                    <span class="char" style="--i:6">r</span>
+                    <span class="char" style="--i:7">a</span>
+                </span>
+                <span class="char" style="--i:8">.</span>
+                <span class="char" style="--i:9">m</span>
+                <span class="char" style="--i:10">e</span>
+            </h1>
+            <div class="preloader-progress-wrap">
+                <div class="preloader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particle Canvas -->
+    <canvas class="particle-canvas" id="particleCanvas"></canvas>
+
+    <!-- Background Gradients & Blobs -->
+    <div class="blobblob blob-1" id="blob1"></div>
+    <div class="blobblob blob-2" id="blob2"></div>
+    <div class="blobblob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Chidera</span>.me
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#tools" class="nav-link">Tools</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link nav-btn">Let's Talk</a>
+            </nav>
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-certified">
+                        <i class="fa-solid fa-graduation-cap"></i> ALX Certified Virtual Assistant (2025)
+                    </div>
+                    <h1 class="hero-title">
+                        Elevating Brands Through <span class="gradient-text" id="typing-text">Strategic
+                            Engagement</span><span class="typing-cursor">|</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Okechukwu Blessing Chidera</strong>. I leverage my academic background in
+                        Sociology & Anthropology to decode digital behavior, build authentic communities, and streamline
+                        your operations as a high-performing Virtual Assistant.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#portfolio" class="btn btn-primary ripple-btn">Explore Portfolio</a>
+                        <a href="#contact" class="btn btn-secondary ripple-btn">Get in Touch</a>
+                    </div>
+                    <div class="hero-social-proof">
+                        <span class="proof-chip"><i class="fa-solid fa-star"></i> ALX Certified 2025</span>
+                        <span class="proof-chip"><i class="fa-solid fa-globe"></i> Remote-Ready Worldwide</span>
+                        <span class="proof-chip"><i class="fa-solid fa-clock"></i> Fast 24h Turnaround</span>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="avatar-card">
+                        <div class="avatar-glow"></div>
+                        <div class="avatar-frame">
+                            <img src="assets/profile_avatar.jpeg" alt="Okechukwu Blessing Chidera" class="avatar-img">
+                        </div>
+                        <div class="avatar-badge avatar-badge-1">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>Organic Growth</span>
+                        </div>
+                        <div class="avatar-badge avatar-badge-2">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                            <span>Inbox Pro</span>
+                        </div>
+                        <div class="avatar-badge avatar-badge-3">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <span>CapCut Editor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Fusing human science with digital marketing strategy</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info-card glass-card">
+                        <h3>Understanding Digital Behavior</h3>
+                        <p>
+                            With an academic foundation in <strong>Sociology and Anthropology</strong>, I view social
+                            media through a unique lens. I don't just see numbers and clicks—I see human interactions,
+                            communities, and cultural patterns.
+                        </p>
+                        <p>
+                            This perspective allows me to draft social media strategies that appeal to core human
+                            motivations, facilitating authentic connections between brands and their audiences. Whether
+                            managing communities or designing content plans, my approach is rooted in empathy,
+                            observation, and communication excellence.
+                        </p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fa-solid fa-map-pin"></i> Location</span>
+                                <span class="detail-val">Awka, Anambra State, Nigeria</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fa-solid fa-language"></i> Languages</span>
+                                <span class="detail-val">English (Professional), Igbo (Professional)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-stats-grid">
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-hourglass-start"></i></div>
+                            <h4 class="stat-num" data-counter="5" data-suffix="+ Years">0</h4>
+                            <p class="stat-desc">Content Creation & Editing Experience</p>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                            <h4 class="stat-num" data-counter="100" data-suffix="%">0</h4>
+                            <p class="stat-desc">Community Engagement Focus</p>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-tasks"></i></div>
+                            <h4 class="stat-num" data-counter="40" data-suffix="+ Clients">0</h4>
+                            <p class="stat-desc">Calendar, Travel & Inbox Workflows</p>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <h4 class="stat-num" data-counter="3" data-suffix="x Certified">0</h4>
+                            <p class="stat-desc">Rigorous Professional Certifications</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day in the Life Slider -->
+                <div class="day-in-life glass-card scroll-reveal">
+                    <h3 class="day-in-life-title"><i class="fa-solid fa-clock"></i> A Day in the Life of Blessing</h3>
+                    <p class="day-in-life-intro">How a Certified Virtual Assistant structures a high-productivity day
+                        for her clients.</p>
+                    <div class="day-slider-container">
+                        <div class="day-time-tabs">
+                            <button class="day-tab active" data-time="08:00 AM">
+                                <span class="tab-hour">08:00 AM</span>
+                                <span class="tab-label">Inbox & Sync</span>
+                            </button>
+                            <button class="day-tab" data-time="11:00 AM">
+                                <span class="tab-hour">11:00 AM</span>
+                                <span class="tab-label">Creative Work</span>
+                            </button>
+                            <button class="day-tab" data-time="02:00 PM">
+                                <span class="tab-hour">02:00 PM</span>
+                                <span class="tab-label">Community Growth</span>
+                            </button>
+                            <button class="day-tab" data-time="04:00 PM">
+                                <span class="tab-hour">04:00 PM</span>
+                                <span class="tab-label">Client Check-ins</span>
+                            </button>
+                            <button class="day-tab" data-time="06:00 PM">
+                                <span class="tab-hour">06:00 PM</span>
+                                <span class="tab-label">Trends & Skills</span>
+                            </button>
+                        </div>
+                        <div class="day-content-display">
+                            <div class="day-details-panel active" id="day-08:00-AM">
+                                <div class="day-details-header">
+                                    <span class="day-time-badge"><i class="fa-solid fa-sun"></i> 08:00 AM</span>
+                                    <h4>Inbox & Calendar Synchronization</h4>
+                                </div>
+                                <p class="day-details-text">
+                                    Starting the day with client email triage, filtering priority leads, updating
+                                    calendars, and resolving scheduling conflicts across global time zones. Reaching
+                                    Zero Inbox before clients wake up.
+                                </p>
+                                <div class="day-details-stats">
+                                    <div class="day-stat-chip"><i class="fa-solid fa-check-double"></i> Zero Inbox
+                                        Achieved</div>
+                                    <div class="day-stat-chip"><i class="fa-solid fa-calendar-check"></i> 100% Calendar
+                                        Sync</div>
+                                </div>
+                            </div>
+                            <div class="day-details-panel" id="day-11:00-AM" style="display: none;">
+                                <div class="day-details-header">
+                                    <span class="day-time-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> 11:00
+                                        AM</span>
+                                    <h4>Content Design & Video Editing</h4>
+                                </div>
+                                <p class="day-details-text">
+                                    Diving deep into creative production. Designing brand assets in Canva, editing
+                                    short-form videos in CapCut with dynamic subtitles and cuts, and drafting captions
+                                    designed to drive engagement.
+                                </p>
+                                <div class="day-details-stats">
+                                    <div class="day-stat-chip"><i class="fa-solid fa-palette"></i> 5+ Canva Assets</div>
+                                    <div class="day-stat-chip"><i class="fa-solid fa-video"></i> 2 Shorts/Reels Edited
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="day-details-panel" id="day-02:00-PM" style="display: none;">
+                                <div class="day-details-header">
+                                    <span class="day-time-badge"><i class="fa-solid fa-users"></i> 02:00 PM</span>
+                                    <h4>Community Growth & Engagement</h4>
+                                </div>
+                                <p class="day-details-text">
+                                    Monitoring social platforms, responding to audience DMs, engaging with relevant
+                                    niche accounts, building organic community relationships, and analyzing real-time
+                                    post performance.
+                                </p>
+                                <div class="day-details-stats">
+                                    <div class="day-stat-chip"><i class="fa-solid fa-comments"></i> 50+ DMs & Comments
+                                        Handled</div>
+                                    <div class="day-stat-chip"><i class="fa-solid fa-arrow-trend-up"></i> Organic Reach
+                                        Check</div>
+                                </div>
+                            </div>
+                            <div class="day-details-panel" id="day-04:00-PM" style="display: none;">
+                                <div class="day-details-header">
+                                    <span class="day-time-badge"><i class="fa-solid fa-paper-plane"></i> 04:00 PM</span>
+                                    <h4>Client Updates & Scheduled Dispatches</h4>
+                                </div>
+                                <p class="day-details-text">
+                                    Providing structured daily status updates to clients, mapping out the next day's
+                                    tasks, scheduling posts using buffer/scheduler tools, and organizing file
+                                    directories.
+                                </p>
+                                <div class="day-details-stats">
+                                    <div class="day-stat-chip"><i class="fa-solid fa-envelope-open-text"></i> Structured
+                                        EOD Reports</div>
+                                    <div class="day-stat-chip"><i class="fa-solid fa-clock"></i> Posts Scheduled for
+                                        Peak Hours</div>
+                                </div>
+                            </div>
+                            <div class="day-details-panel" id="day-06:00-PM" style="display: none;">
+                                <div class="day-details-header">
+                                    <span class="day-time-badge"><i class="fa-solid fa-graduation-cap"></i> 06:00
+                                        PM</span>
+                                    <h4>Continuous Learning & Upskilling</h4>
+                                </div>
+                                <p class="day-details-text">
+                                    Keeping ahead of the curve by researching emerging AI productivity tools, studying
+                                    viral algorithm updates, and refining operational workflows to offer premium client
+                                    support.
+                                </p>
+                                <div class="day-details-stats">
+                                    <div class="day-stat-chip"><i class="fa-solid fa-lightbulb"></i> Algorithm Trends
+                                        Analyzed</div>
+                                    <div class="day-stat-chip"><i class="fa-solid fa-bolt"></i> AI Workflow Optimization
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My Skills</h2>
+                    <p class="section-subtitle">Comprehensive administrative and creative capabilities</p>
+                </div>
+                <div class="skills-grid">
+                    <!-- Content Creation -->
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="fa-solid fa-palette"></i></div>
+                        <h3 class="skill-title">Content Creation</h3>
+                        <p class="skill-desc">
+                            Crafting visually arresting and high-impact social media assets, marketing materials, and
+                            copy designed to spark conversations and represent your brand identity seamlessly.
+                        </p>
+                        <ul class="skill-bullets">
+                            <li>Visual design & aesthetic branding</li>
+                            <li>High-converting copy & captions</li>
+                            <li>Interactive polls & stories strategy</li>
+                        </ul>
+                    </div>
+
+                    <!-- Email & Inbox Management -->
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <h3 class="skill-title">Email & Inbox Management</h3>
+                        <p class="skill-desc">
+                            Decluttering communication channels by organizing, prioritizing, and responding to high
+                            volumes of client inquiries with professional etiquette and speedy responses.
+                        </p>
+                        <ul class="skill-bullets">
+                            <li>Zero-inbox methodology</li>
+                            <li>Filtering and label systems</li>
+                            <li>Client & customer communication templates</li>
+                        </ul>
+                    </div>
+
+                    <!-- Video Editing -->
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="fa-solid fa-video"></i></div>
+                        <h3 class="skill-title">Video Editing</h3>
+                        <p class="skill-desc">
+                            Turning raw mobile footage into high-quality vertical videos tailored for TikTok, Reels, and
+                            Shorts, complete with engaging captions, effects, and trending sound alignments.
+                        </p>
+                        <ul class="skill-bullets">
+                            <li>Short-form video layout & pacing</li>
+                            <li>Dynamic kinetic subtitles</li>
+                            <li>Sound design & trending music integration</li>
+                        </ul>
+                    </div>
+
+                    <!-- Calendar Management -->
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                        <h3 class="skill-title">Calendar Management</h3>
+                        <p class="skill-desc">
+                            Streamlining schedules, setting up automatic meeting triggers, coordinating availability,
+                            and ensuring zero booking conflicts across multiple global time zones.
+                        </p>
+                        <ul class="skill-bullets">
+                            <li>Calendly & Google Calendar setup</li>
+                            <li>Meeting agendas & briefs preparation</li>
+                            <li>Buffer time planning & time blocking</li>
+                        </ul>
+                    </div>
+
+                    <!-- Travel Planning -->
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="fa-solid fa-plane"></i></div>
+                        <h3 class="skill-title">Travel Planning</h3>
+                        <p class="skill-desc">
+                            Organizing complete, worry-free travel itineraries, researching flight options, finding
+                            premium stays, and mapping out transport logistics.
+                        </p>
+                        <ul class="skill-bullets">
+                            <li>Detailed day-by-day travel itineraries</li>
+                            <li>Flight booking logs & expense tracking</li>
+                            <li>Local guide references & dining reservations</li>
+                        </ul>
+                    </div>
+
+                    <!-- Content Planning & Strategy -->
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h3 class="skill-title">Content & Brand Planning</h3>
+                        <p class="skill-desc">
+                            Building consistent social pipelines via monthly content calendars, keyword research, and
+                            detailed competitor analysis to keep your platforms constantly active.
+                        </p>
+                        <ul class="skill-bullets">
+                            <li>Grid planning & theme layouts</li>
+                            <li>Content scheduling & batching</li>
+                            <li>Hashtag & SEO optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Stack Section -->
+        <section id="tools" class="tools-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tools I Excel In</h2>
+                    <p class="section-subtitle">My professional digital toolbelt for efficient delivery</p>
+                </div>
+                <div class="tools-grid">
+                    <!-- Canva -->
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-wrapper color-canva">
+                            <i class="fa-solid fa-bezier-curve"></i>
+                        </div>
+                        <h3>Canva</h3>
+                        <p>Used extensively to create engaging visual content, aesthetic layouts, carousel designs, and
+                            client presentation slides.</p>
+                    </div>
+                    <!-- Google Workspace -->
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-wrapper color-google">
+                            <i class="fa-brands fa-google"></i>
+                        </div>
+                        <h3>Google Workspace</h3>
+                        <p>For document draftings, spreadsheets trackers, automated forms, professional drive
+                            management, and calendars.</p>
+                    </div>
+                    <!-- CapCut -->
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-wrapper color-capcut">
+                            <i class="fa-solid fa-scissors"></i>
+                        </div>
+                        <h3>CapCut</h3>
+                        <p>My go-to video tool for crafting TikToks, Reels, transitions, adding subtitles, and timing
+                            beats to trending audio.</p>
+                    </div>
+                    <!-- Lensa -->
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-wrapper color-lensa">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3>Lensa</h3>
+                        <p>Utilized for advanced photo enhancement, creative edits, filters, and polished graphic
+                            materials.</p>
+                    </div>
+                    <!-- TikTok -->
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-wrapper color-tiktok">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </div>
+                        <h3>TikTok</h3>
+                        <p>Leveraging community features, spotting fast-moving viral video trends, and launching organic
+                            growth campaigns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Professional Experience</h2>
+                    <p class="section-subtitle">A proven track record of content development and management</p>
+                </div>
+                <div class="timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2020 - Present</span>
+                            <h3 class="timeline-title">Content Creator</h3>
+                            <span class="timeline-org">Freelance & Personal Brand</span>
+                            <p class="timeline-desc">
+                                Planning, filming, and executing engaging content across personal and client channels.
+                                Focussed heavily on storytelling, visual assets creation, and maintaining active viewer
+                                communities.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2023 - present</span>
+                            <h3 class="timeline-title">Social Media Manager</h3>
+                            <span class="timeline-org">Boutique Brands & Digital Agencies</span>
+                            <p class="timeline-desc">
+                                Managed daily operations on client profiles. Spearheaded organic engagement strategies,
+                                oversaw comments/replies, managed community forums, and monitored brand sentiment and
+                                engagement metrics.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Experience Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2020 - Present</span>
+                            <h3 class="timeline-title">Content Editor</h3>
+                            <span class="timeline-org">Independent Contractor</span>
+                            <p class="timeline-desc">
+                                Restructuring raw audio, video, and text drafts into clean, highly engaging
+                                deliverables. Ensured high-level consistency, typography alignment, and visual polish
+                                across cross-platform assets.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Portfolio Showcase</h2>
+                    <p class="section-subtitle">A glimpse into recent design layouts and campaign work</p>
+                </div>
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-card glass-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/portfolio_post.png" alt="Canva Social Media Design Template"
+                                class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <a href="assets/portfolio_post.png" target="_blank" class="portfolio-view-btn"><i
+                                        class="fa-solid fa-expand"></i> View Full Image</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-tag">Social Media Design</span>
+                            <h3 class="portfolio-item-title">Canva Content Template</h3>
+                            <p class="portfolio-item-desc">
+                                A high-engagement social media template themed around growth tips. Features an aesthetic
+                                pastel peach and lavender gradient with structured, easy-to-read typography.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Calendar Matcher Simulator -->
+                    <div class="portfolio-card glass-card">
+                        <div class="portfolio-img-wrapper">
+                            <div class="interactive-calendar-wrapper">
+                                <div class="calendar-sim-header">
+                                    <span class="sim-dot red"></span>
+                                    <span class="sim-dot yellow"></span>
+                                    <span class="sim-dot green"></span>
+                                    <span class="calendar-sim-title">Schedule Sync Demo</span>
+                                </div>
+                                <div class="calendar-sim-body">
+                                    <p class="cal-sim-instruction">Click an available slot to schedule a virtual coffee
+                                        chat:</p>
+                                    <div class="calendar-sim-slots">
+                                        <button class="cal-slot available" data-time="09:00 AM">09:00 AM</button>
+                                        <button class="cal-slot booked" disabled>10:00 AM (Focus Block)</button>
+                                        <button class="cal-slot available" data-time="11:30 AM">11:30 AM</button>
+                                        <button class="cal-slot booked" disabled>01:00 PM (Lunch Sync)</button>
+                                        <button class="cal-slot available" data-time="03:00 PM">03:00 PM</button>
+                                        <button class="cal-slot available" data-time="04:30 PM">04:30 PM</button>
+                                    </div>
+                                    <div class="calendar-sim-status" id="cal-status-text">Select a time slot above</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-tag">Administrative</span>
+                            <h3 class="portfolio-item-title">Interactive Calendar Coordinator</h3>
+                            <p class="portfolio-item-desc">
+                                Live booking coordinator demo showing how I prioritize focus blocks, resolve scheduling
+                                conflicts, and manage calendar structures seamlessly.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Zero Inbox Simulator Game -->
+                    <div class="portfolio-card glass-card">
+                        <div class="portfolio-img-wrapper">
+                            <div class="interactive-inbox-wrapper">
+                                <div class="inbox-sim-header">
+                                    <span>Inbox Zero Simulator</span>
+                                    <span class="inbox-count" id="inbox-count-badge">3 Unread</span>
+                                </div>
+                                <div class="inbox-sim-progress">
+                                    <div class="inbox-progress-bar" id="inbox-progress-bar" style="width: 0%;"></div>
+                                </div>
+                                <div class="inbox-sim-list" id="inbox-sim-list">
+                                    <div class="inbox-sim-item" id="inbox-item-1">
+                                        <div class="inbox-item-info">
+                                            <span class="badge badge-green">Partnership</span>
+                                            <p class="inbox-item-subject">Collab Invitation Request</p>
+                                        </div>
+                                        <div class="inbox-item-actions">
+                                            <button class="inbox-action-btn archive-btn"
+                                                onclick="archiveEmail('inbox-item-1', 1)" aria-label="Archive Email"><i
+                                                    class="fa-solid fa-box-archive"></i></button>
+                                        </div>
+                                    </div>
+                                    <div class="inbox-sim-item" id="inbox-item-2">
+                                        <div class="inbox-item-info">
+                                            <span class="badge badge-blue">Spam</span>
+                                            <p class="inbox-item-subject">Get 1 Million Followers Fast!</p>
+                                        </div>
+                                        <div class="inbox-item-actions">
+                                            <button class="inbox-action-btn spam-btn"
+                                                onclick="archiveEmail('inbox-item-2', 2)" aria-label="Mark Spam"><i
+                                                    class="fa-solid fa-ban"></i></button>
+                                        </div>
+                                    </div>
+                                    <div class="inbox-sim-item" id="inbox-item-3">
+                                        <div class="inbox-item-info">
+                                            <span class="badge badge-purple">Schedule</span>
+                                            <p class="inbox-item-subject">Urgent: Reschedule Monday Sync</p>
+                                        </div>
+                                        <div class="inbox-item-actions">
+                                            <button class="inbox-action-btn reply-btn"
+                                                onclick="archiveEmail('inbox-item-3', 3)"
+                                                aria-label="Handle Appointment"><i
+                                                    class="fa-solid fa-calendar-day"></i></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inbox-sim-success hidden" id="inbox-success-screen">
+                                    <i class="fa-solid fa-circle-check success-check-icon"></i>
+                                    <h5>Zero Inbox Achieved!</h5>
+                                    <p>Decluttered and categorized successfully. Blessing saved you 2.5 hours today!</p>
+                                    <button class="btn-reset-sim" onclick="resetInboxSimulator()">Reset Game</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-tag">Operations</span>
+                            <h3 class="portfolio-item-title">Interactive Inbox Organizer</h3>
+                            <p class="portfolio-item-desc">
+                                Clean up and sort critical correspondence in real time. Experience how I implement email
+                                sorting, tag priorities, and zero-inbox methodologies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="section-subtitle">Get in touch to streamline your social and operational workflows</p>
+                </div>
+                <div class="contact-grid-centered">
+                    <!-- Contact Cards -->
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-card-content">
+                            <h4>Email Me</h4>
+                            <a href="mailto:Blessingchidera400@gmail.com"
+                                class="contact-link">Blessingchidera400@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-card-content">
+                            <h4>Call Me</h4>
+                            <a href="tel:+2347053488484" class="contact-link">07053488484</a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-card-content">
+                            <h4>Location</h4>
+                            <p class="contact-text">Hunan Villa, Amansea, Awka, Anambra State, Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Okechukwu Blessing Chidera. All rights reserved.</p>
+            <p class="footer-design">Designed with <i class="fa-solid fa-heart color-love"></i> and precision by
+                techBundo</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/2347053488484?text=Hi%20Blessing,%20I'm%20interested%20in%20your%20Virtual%20Assistant%20services!"
+        target="_blank" class="whatsapp-float-btn" id="whatsappFloatBtn" aria-label="Chat with Blessing on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+    </a>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="portfolioLightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <div class="lightbox-content-card glass-card">
+            <img src="" alt="Portfolio Showcase" class="lightbox-img" id="lightboxImg">
+            <div class="lightbox-info">
+                <span class="lightbox-tag" id="lightboxTag">Tag</span>
+                <h3 class="lightbox-title" id="lightboxTitle">Project Title</h3>
+                <p class="lightbox-desc" id="lightboxDesc">Project Description</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Virtual Chat Assistant -->
+    <div class="va-chat-widget" id="vaChatWidget">
+        <!-- <button class="va-chat-toggle" id="vaChatToggle" aria-label="Chat with Blessing's Assistant">
+            <span class="chat-toggle-icon"><i class="fa-solid fa-comments"></i></span>
+            <span class="chat-toggle-text">Chat with Blessing's Bot</span>
+            <span class="chat-online-dot"></span>
+        </button> -->
+        <div class="va-chat-window glass-card" id="vaChatWindow">
+            <div class="va-chat-header">
+                <div class="va-avatar">
+                    <img src="assets/profile_avatar.jpeg" alt="Chidera AI Bot" class="va-avatar-img">
+                    <span class="chat-online-dot"></span>
+                </div>
+                <div class="va-header-info">
+                    <h4>Chidera's Bot</h4>
+                    <p>Online | Virtual Assistant Persona</p>
+                </div>
+                <button class="va-chat-close" id="vaChatClose" aria-label="Close Chat">&times;</button>
+            </div>
+            <div class="va-chat-messages" id="vaChatMessages">
+                <div class="chat-msg bot">
+                    <div class="msg-bubble">
+                        Hello! 👋 I'm Chidera's digital assistant. Ask me anything about her services, experience, or
+                        availability!
+                    </div>
+                </div>
+            </div>
+            <div class="va-chat-typing hidden" id="vaChatTyping">
+                <span class="typing-dot"></span>
+                <span class="typing-dot"></span>
+                <span class="typing-dot"></span>
+            </div>
+            <div class="va-chat-chips" id="vaChatChips">
+                <button class="chat-chip" data-question="services">🛠️ Services & Rates</button>
+                <button class="chat-chip" data-question="availability">📅 Current Availability</button>
+                <button class="chat-chip" data-question="contact">💼 Let's work together</button>
+                <button class="chat-chip" data-question="fact">✨ Fun fact about Chidera</button>
+            </div>
+            <div class="va-chat-input-area">
+                <input type="text" id="vaChatInput" placeholder="Ask a custom question..."
+                    aria-label="Ask a custom question">
+                <button id="vaChatSend" aria-label="Send Message"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Javascript -->
+    <script src="app.js"></script>
+</body>
+
+</html>
